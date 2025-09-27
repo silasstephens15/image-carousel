@@ -17,3 +17,22 @@ img {
   white-space: nowrap;
   font-size: 0;
 }
+
+.img-scroll {
+  text-align: center;
+  font-size: 3vh;
+  height: 5vh;
+  aspect-ratio: 1/1;
+  position: absolute;
+  border-radius: 100%;
+  background-color: grey;
+  opacity: 0.7;
+  top: 45%;
+}
+#right {
+  right: 20px;
+}
+
+#left {
+  left: 20px;
+}
