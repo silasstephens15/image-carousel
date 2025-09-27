@@ -1,1 +1,1 @@
-# image-carousel
+This is following the Odin Project's image carousel assignment. The final result will be an image carousel that allows users to cycle through a series of images. The code will be reusable for future projects.
