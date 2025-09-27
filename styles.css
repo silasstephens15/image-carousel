@@ -1,0 +1,19 @@
+img {
+  display: inline-block;
+  height: 30vh;
+  width: 50vh;
+}
+
+.frame {
+  position: relative;
+  height: 30vh;
+  width: 50vh;
+  overflow: hidden;
+  margin: auto;
+}
+
+.container {
+  position: absolute;
+  white-space: nowrap;
+  font-size: 0;
+}
